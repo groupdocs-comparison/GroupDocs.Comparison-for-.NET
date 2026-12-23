@@ -32,7 +32,7 @@ namespace GroupDocs.Comparison.Examples.CSharp.BasicUsage
                 };
 
                 comparer.Add(File.OpenRead(Constants.OcrTargetImage));
-                comparer.Compare(outputFileName, options);
+                var result = comparer.Compare(outputFileName, options);
             }
             Console.WriteLine($"\nOCR comparing of two images finished successfully.\nCheck output in {outputDirectory}.");
         }

@@ -77,9 +77,7 @@ namespace GroupDocs.Comparison.Examples.CSharp
             AcceptRejectDetectedChangesPath.Run();
             #endregion
 
-            #region Update changes from stream
-            AcceptRejectDetectedChangesStream.Run();
-            #endregion
+            AcceptRejectDetectedChangesOnPropertyLevel.Run();
 
             #region Multicompare documents from path
             CompareMultipleDocumentsPath.CompareMultipleWordsDocuments();

@@ -99,9 +99,12 @@ namespace GroupDocs.Comparison.Examples.CSharp
         public static string ResultRevisions => "result.docx";
         public static string ResultFolder => "ResultFolderCompare";
 
+        public static string OcrSourceImage => GetSampleFilePath("ocr/source.png");
+        public static string OcrTargetImage => GetSampleFilePath("ocr/target.png");
+
         public static string DiagramSettings => GetSampleFilePath("basicShapes.vssx");
         public static string CustomFont => GetSampleFilePath("");
-        private static string GetSampleFilePath(string filePath) => Path.Combine(SamplesPath, filePath);
+        public static string GetSampleFilePath(string filePath) => Path.Combine(SamplesPath, filePath);
 
         public static string GetOutputDirectoryPath([CallerFilePath] string callerFilePath = null, string nameChildFolder = null)
         {
